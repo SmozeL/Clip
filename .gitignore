@@ -1,0 +1,17 @@
+# Vidéos et médias (sur le Drive)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+
+# Environnement
+.env
+__pycache__/
+node_modules/
+.venv/
+
+# Système
+.DS_Store
+Thumbs.db
